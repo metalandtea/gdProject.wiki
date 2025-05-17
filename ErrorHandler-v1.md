@@ -26,7 +26,7 @@ These are the functions you can use, with their implementations.
 
 ### `errorCreate(_name, _desc)`
 
-`errorCreate(_name, _desc)` takes two parameters and creates Errors from them. It also returns their respective id in the system. The error structs are added to the `errors` array like so, where `error_sys` is the system created with `new ErrorHandler(_name)`:
+`errorCreate(_name, _desc)` takes two parameters and creates Errors from them. It also returns their respective error_code in the system. The error structs are added to the `errors` array like so, where `error_sys` is the system created with `new ErrorHandler(_name)`:
 
 ```js
 error_sys.errorCreate("Test 0", "Test Description 0"); // null = 0;
